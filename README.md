@@ -1,16 +1,16 @@
-## Hi there 👋
+# G-Stahl Data Archive
 
-<!--
-**g-stahl-data/g-stahl-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my professional research repository. This space serves as a bridge between traditional Information Science and modern Data Analysis.
 
-Here are some ideas to get you started:
+## 🛠 Areas of Focus
+- **Taxonomy & Metadata:** Organizing complex information systems and digital archives.
+- **Financial Data Science:** Utilizing Python and Pandas for market analysis and algorithmic research.
+- **Logic & Philosophy:** Applying formal logic and ethical frameworks to information architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Background
+- **Master of Library Science (MLS)** with a Certificate in Archival Work.
+- **Degrees in Philosophy and Psychology**, focusing on analytical reasoning.
+
+## 📈 Current Projects
+- Developing modular Python-based trading tools.
+- Curating personal research datasets using archival best practices.
